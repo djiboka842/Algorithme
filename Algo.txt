@@ -1,0 +1,30 @@
+Algorithme: analyse phrase
+Variables: car: caractère
+               log, mot ,voyelle: entier
+DEBUT
+    log:=0
+    mot:=1
+    voyelle:=0
+    écrire("Saisir une phrase" 
+    lire("car") 
+   // determination de la longeur 
+   Tant que (car != ".") Faire
+    log:=log + 1
+    // determinons le nombre de mot 
+    Si (car=" ") Alors
+        mot:= mot + 1
+    Finsi
+    // determinons le nombre de voyelle
+    Si (car= "a" ou car= "e" ou car= "o" ou car="u" ou car="i") Alors
+        voyelle= + 1
+    Finsi
+lire ("car")
+ecrire(la longeur de la phrase est :",log")
+ecrire (le nombre de mot est :",mot")
+ecrire (le nombre de voyelle :",voyelle")
+
+
+   FinFaire     
+    
+    
+FIN
